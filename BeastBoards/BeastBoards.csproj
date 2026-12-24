@@ -51,10 +51,10 @@
 	<!-- MelonLoader references (UnityEngine stuff taken from game files, could also use nuget as the bepin config does) -->
 	<ItemGroup Condition="$(Configuration.StartsWith('Mod_MelonLoader'))">
 		<Reference Include="MelonLoader">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\I Am Your Beast\MelonLoader\MelonLoader.dll</HintPath>
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\I Am Your Beast\MelonLoader\net6\MelonLoader.dll</HintPath>
 		</Reference>
 		<Reference Include="0Harmony">
-			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\I Am Your Beast\MelonLoader\0Harmony.dll</HintPath>
+			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\I Am Your Beast\MelonLoader\net6\0Harmony.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.Mathematics">
 			<HintPath>C:\Program Files (x86)\Steam\steamapps\common\I Am Your Beast\I Am Your Beast_Data\Managed\Unity.Mathematics.dll</HintPath>

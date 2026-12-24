@@ -27,3 +27,7 @@ The mod has to interact with a server in order to store and display your times. 
 ## Contact
 
 Feel free to leave an issue here if you run into any issues or have any suggestions. You can also contact me on [BlueSky](https://bsky.app/profile/videogamesarebad.co.uk).
+
+## AI
+
+Absolutely no generative AI has been used to create this mod. I am strongly against the use of generative AI, including for coding. 
